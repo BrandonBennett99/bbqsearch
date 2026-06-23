@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bbqsearch"
+version = "0.1.5"
+description = "General configurable queue-based search algorithm for teaching AI."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["search", "teaching"]
+
+authors = [
+  { name = "Brandon Bennett", email="B.Bennett@leeds.ac.uk" }
+]
+
+#[project.urls]
+#Homepage = "https://github.com/..."
+#Repository = "https://github.com/..."
+
+[tool.hatch.build]
+dev-mode-dirs = ["src"]
+
+[tool.hatch.build.targets.wheel]
+#sources = ["src"]
+packages = ["src/bbqsearch"]
