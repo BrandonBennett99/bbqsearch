@@ -3,7 +3,7 @@
 
 # ------------------------------------------------------------------
 # Generated from: /content/drive/MyDrive/GIT-repos/bbqsearch/code_nb_wrappers/bbqsearch.ipynb
-# Generated on:   2026-06-20 14:44:02
+# Generated on:   2026-06-26 17:42:49
 # ------------------------------------------------------------------
 
 
@@ -25,42 +25,25 @@ def get_ipython():
 # * Part of `bbqserch` Repo
 # * Repo management from: [`RepoMan_bbqsearch.ipynb`](https://colab.research.google.com/drive/1tQK5QBRfXdpdOjP39dihwmbx9crrk1lv)
 
-# In[2]:
+# In[1]:
 
 
 ## Notebook Code Excluded
 
 
-# In[18]:
+# In[3]:
 
 
 ## Notebook Code Excluded
 
 
-# ### Notebook to Python Conversion
-# 
-# The function `notebook_to_python()` converts a Jupyter notebook (`.ipynb`) into a Python module (`.py`) using `nbconvert`.
-# 
-# Optional post-processing steps can:
-# 
-# - **strip** sections marked between `#<<<` and `#>>>` by commenting them out;
-# - **nomagic** insert a dummy `get_ipython()` definition so that any notebook magics (e.g. `!cmd`, `%magic`, `%%shell`) accidentally left in the notebook are ignored when the generated module is imported or executed outside Jupyter.
-# 
-# This makes it convenient to maintain a Python package directly from notebook source files.
-
-# In[38]:
+# In[ ]:
 
 
 ## Notebook Code Excluded
 
 
-# In[37]:
-
-
-## Notebook Code Excluded
-
-
-# In[11]:
+# In[ ]:
 
 
 ## Notebook Code Excluded
